@@ -1,4 +1,4 @@
-/home/project/codecrafthub/src/main/java/CodeCraftHubApplication.java
-/home/project/codecrafthub/src/main/java/com/codecrafthub/service/CourseService.java
-/home/project/codecrafthub/src/main/java/com/codecrafthub/model/Course.java
-/home/project/codecrafthub/src/main/java/com/codecrafthub/controller/CourseController.java
+/home/project/CodeCraftHub/src/main/java/com/codecrafthub/service/CourseService.java
+/home/project/CodeCraftHub/src/main/java/CodeCraftHubApplication.java
+/home/project/CodeCraftHub/src/main/java/com/codecrafthub/controller/CourseController.java
+/home/project/CodeCraftHub/src/main/java/com/codecrafthub/model/Course.java
